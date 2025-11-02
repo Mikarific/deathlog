@@ -32,8 +32,8 @@
   "depends": {
     "fabricloader": "*",
     "fabric": "*",
-    "minecraft": ">=1.21.6",
-    "owo-lib": ">=0.12.21"
+    "minecraft": ">=1.21.10",
+    "owo-lib": ">=0.12.24"
   },
   "suggests": {
     "trinkets": ">=3.10.0"
